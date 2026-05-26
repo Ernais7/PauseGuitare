@@ -1,0 +1,60 @@
+name: pauseguitare
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.5
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+  flutter_svg: ^2.3.0
+  flutter_timer_countdown: ^1.0.7
+  http: ^1.6.0
+  intl: ^0.20.2
+  go_router: ^17.2.3
+  provider: ^6.1.5+1
+  shared_preferences: ^2.5.5
+  flutter_native_splash: ^2.4.7
+  flutter_launcher_icons: ^0.14.4
+  app_settings: ^5.1.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^6.0.0
+
+flutter:
+
+  uses-material-design: true
+
+  assets:
+    - assets/images/
+
+  fonts:
+    - family: Gelica
+      fonts:
+        - asset: assets/fonts/Gelica_Black.ttf
+    - family: Parabolica
+      fonts:
+        - asset: assets/fonts/Parabolica_Medium.ttf
+
+flutter_native_splash:
+  color: "#000000"
+  image: assets/images/splash.png
+  android_12:
+    color: "#000000"
+    image: assets/images/splash.png
+
+flutter_launcher_icons:
+  android: "launcher_icon"
+  ios: true
+  image_path: "assets/images/icon.png"
+  min_sdk_android: 21
+  adaptive_icon_foreground: "assets/images/icon_foreground.png"
+  adaptive_icon_background: "assets/images/icon_background.png"
